@@ -1,0 +1,121 @@
+{
+  "model_type": "LinearRegression (scikit-learn)",
+  "model_version": "1.0.0",
+  "trained_at_utc": "2026-12-05T16:52:24.393137+00:00",
+  "dataset_file": "Admission_Predict_Ver1.1.csv",
+  "feature_columns": [
+    "GRE Score",
+    "TOEFL Score",
+    "University Rating",
+    "SOP",
+    "LOR",
+    "CGPA",
+    "Research"
+  ],
+  "target_column": "Chance of Admit",
+  "train_samples": 400,
+  "test_samples": 100,
+  "random_state": 42,
+  "intercept": -1.421447,
+  "coefficients": {
+    "GRE Score": 0.002434,
+    "TOEFL Score": 0.002996,
+    "University Rating": 0.002569,
+    "SOP": 0.001814,
+    "LOR": 0.017238,
+    "CGPA": 0.112527,
+    "Research": 0.024027
+  },
+  "metrics": {
+    "mae": 0.042723,
+    "mse": 0.003705,
+    "rmse": 0.060866,
+    "r2_score": 0.818843
+  },
+  "dataset_inspection": {
+    "original_columns": [
+      "Serial No.",
+      "GRE Score",
+      "TOEFL Score",
+      "University Rating",
+      "SOP",
+      "LOR ",
+      "CGPA",
+      "Research",
+      "Chance of Admit "
+    ],
+    "cleaned_columns": [
+      "GRE Score",
+      "TOEFL Score",
+      "University Rating",
+      "SOP",
+      "LOR",
+      "CGPA",
+      "Research",
+      "Chance of Admit"
+    ],
+    "raw_rows": 500,
+    "clean_rows": 500,
+    "missing_values_before_cleaning": {
+      "GRE Score": 0,
+      "TOEFL Score": 0,
+      "University Rating": 0,
+      "SOP": 0,
+      "LOR": 0,
+      "CGPA": 0,
+      "Research": 0,
+      "Chance of Admit": 0
+    },
+    "duplicate_rows_detected": 0,
+    "feature_stats": {
+      "GRE Score": {
+        "min": 290.0,
+        "max": 340.0,
+        "mean": 316.472,
+        "std": 11.2951
+      },
+      "TOEFL Score": {
+        "min": 92.0,
+        "max": 120.0,
+        "mean": 107.192,
+        "std": 6.0819
+      },
+      "University Rating": {
+        "min": 1.0,
+        "max": 5.0,
+        "mean": 3.114,
+        "std": 1.1435
+      },
+      "SOP": {
+        "min": 1.0,
+        "max": 5.0,
+        "mean": 3.374,
+        "std": 0.991
+      },
+      "LOR": {
+        "min": 1.0,
+        "max": 5.0,
+        "mean": 3.484,
+        "std": 0.9254
+      },
+      "CGPA": {
+        "min": 6.8,
+        "max": 9.92,
+        "mean": 8.5764,
+        "std": 0.6048
+      },
+      "Research": {
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.56,
+        "std": 0.4969
+      },
+      "Chance of Admit": {
+        "min": 0.34,
+        "max": 0.97,
+        "mean": 0.7217,
+        "std": 0.1411
+      }
+    }
+  }
+}
