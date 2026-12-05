@@ -15,6 +15,7 @@ import { AdminService } from '../core/services/admin.service';
 import { NotificationService } from '../core/services/notification.service';
 
 Chart.register(...registerables);
+Chart.defaults.animation = false;
 
 @Component({
   selector: 'app-admin-analytics',
@@ -183,7 +184,7 @@ export class AdminAnalyticsComponent implements OnInit, OnDestroy {
             },
           ],
         },
-        options: { responsive: true, maintainAspectRatio: false },
+        options: { animation: false, responsive: true, maintainAspectRatio: false },
       });
     }
 

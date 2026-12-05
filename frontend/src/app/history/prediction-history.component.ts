@@ -16,6 +16,7 @@ import { NotificationService } from '../core/services/notification.service';
 import { PredictionService } from '../core/services/prediction.service';
 
 Chart.register(...registerables);
+Chart.defaults.animation = false;
 
 @Component({
   selector: 'app-prediction-history',

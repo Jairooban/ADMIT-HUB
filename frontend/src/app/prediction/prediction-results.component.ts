@@ -16,6 +16,7 @@ import { NotificationService } from '../core/services/notification.service';
 import { PredictionService } from '../core/services/prediction.service';
 
 Chart.register(...registerables);
+Chart.defaults.animation = false;
 
 @Component({
   selector: 'app-prediction-results',
@@ -49,7 +50,7 @@ Chart.register(...registerables);
           <div class="col-lg-5">
             <div class="admit-card p-4 text-center h-100">
               <h5 class="fw-bold text-navy mb-3">Estimated Admission Probability</h5>
-              <div class="mx-auto position-relative" style="max-width: 240px; height: 220px">
+              <div class="mx-auto position-relative" style="width: 220px; height: 220px">
                 <canvas #gaugeCanvas></canvas>
                 <div
                   class="position-absolute top-50 start-50 translate-middle text-center"

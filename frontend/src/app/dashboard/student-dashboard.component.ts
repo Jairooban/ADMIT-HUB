@@ -16,6 +16,7 @@ import { NotificationService } from '../core/services/notification.service';
 import { StudentService } from '../core/services/student.service';
 
 Chart.register(...registerables);
+Chart.defaults.animation = false;
 
 @Component({
   selector: 'app-student-dashboard',
@@ -33,7 +34,7 @@ Chart.register(...registerables);
         <div class="admit-card bg-royal-gradient text-white p-4 p-md-4 mb-4 border-0">
           <div class="row align-items-center g-3">
             <div class="col-lg-8">
-              <span class="badge bg-white bg-opacity-15 text-white mb-2">Student Portal</span>
+              <span class="badge bg-white bg-opacity-25 text-white mb-2">Student Portal</span>
               <h2 class="fw-bold mb-1">Welcome back, {{ d.student_name }}</h2>
               <p class="text-white-50 mb-0 small">
                 Track your graduate admission readiness, run ML predictions, and compare matched universities.
