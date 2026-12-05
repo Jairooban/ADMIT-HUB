@@ -16,9 +16,9 @@ env/
 htmlcov/
 .coverage
 
-# ML Artifacts (keep directory structure)
-backend/saved_models/*.joblib
+# ML Artifacts (keep trained model tracked for serverless deployment)
 !backend/saved_models/.gitkeep
+!backend/saved_models/*.joblib
 
 # Node / Frontend
 frontend/node_modules/

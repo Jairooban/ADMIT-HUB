@@ -1,12 +1,16 @@
 """Application configuration loaded from environment variables."""
 
 from functools import lru_cache
+import os
 from pathlib import Path
 from typing import List
 
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 BACKEND_DIR = Path(__file__).resolve().parents[2]
+_DEFAULT_DB_URL = (
+    "sqlite:////tmp/admit_hub.db" if os.environ.get("VERCEL") else "sqlite:///./admit_hub.db"
+)
 
 
 class Settings(BaseSettings):
@@ -23,7 +27,7 @@ class Settings(BaseSettings):
     ACCESS_TOKEN_REMEMBER_ME_MINUTES: int = 10080
 
     CORS_ORIGINS: str = "http://localhost:4200"
-    DATABASE_URL: str = "sqlite:///./admit_hub.db"
+    DATABASE_URL: str = _DEFAULT_DB_URL
 
     DATASET_PATH: str = "datasets/Admission_Predict_Ver1.1.csv"
     MODEL_PATH: str = "saved_models/admission_linear_regression.joblib"
